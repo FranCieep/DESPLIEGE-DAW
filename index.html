@@ -3,43 +3,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Descripción de tu proyecto">
-    <title>Mi Proyecto Web</title>
+    <meta name="description" content="Tienda de mascotas - Todo lo que tu mascota necesita">
+    <title>PetShop - Tu Tienda de Mascotas</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <!-- Header & Navbar -->
     <header>
-        <nav>
-            <h1>Mi Sitio Web</h1>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-shop"></i> PetShop
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Todo para tu Mascota</h1>
+                    <p class="lead">Los mejores productos y servicios para el cuidado de tus compañeros peludos</p>
+                    <a href="#productos" class="btn btn-primary btn-lg">Ver Productos</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <i class="bi bi-heart-fill"></i>
+                        <p>Imagen de mascotas felices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <main>
-        <section id="inicio">
-            <h2>Bienvenido</h2>
-            <p>Este es un proyecto básico de HTML y CSS3.</p>
+        <!-- Productos Section -->
+        <section id="productos" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Nuestros Productos</h2>
+                
+                <!-- Producto 1 -->
+                <div class="row mb-5 align-items-center">
+                    <div class="col-md-6">
+                        <div class="product-image">
+                            <i class="bi bi-basket-fill"></i>
+                            <p>Alimento Premium</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h3>Alimento Premium</h3>
+                        <p>Ofrecemos una amplia gama de alimentos de alta calidad para perros, gatos y otras mascotas. Nutrición balanceada con ingredientes naturales.</p>
+                        <ul>
+                            <li>Alimento seco y húmedo</li>
+                            <li>Snacks saludables</li>
+                            <li>Suplementos vitamínicos</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary">Ver más</a>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="row mb-5 align-items-center">
+                    <div class="col-md-6 order-md-2">
+                        <div class="product-image">
+                            <i class="bi bi-scissors"></i>
+                            <p>Accesorios y Juguetes</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <h3>Accesorios y Juguetes</h3>
+                        <p>Todo lo que necesitas para el entretenimiento y cuidado de tu mascota. Desde juguetes interactivos hasta camas cómodas.</p>
+                        <ul>
+                            <li>Juguetes interactivos</li>
+                            <li>Camas y mantas</li>
+                            <li>Correas y collares</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="sobre-mi">
-            <h2>Sobre mí</h2>
-            <p>Contenido de la sección.</p>
+        <!-- Servicios Section -->
+        <section id="servicios" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">Nuestros Servicios</h2>
+                
+                <div class="row mb-5 align-items-center">
+                    <div class="col-md-6">
+                        <h3>Peluquería Canina</h3>
+                        <p>Servicio completo de estética para tu mascota con profesionales certificados. Incluye baño, corte, limpieza de oídos y más.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h4>500+</h4>
+                                <p>Mascotas atendidas</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>5★</h4>
+                                <p>Calificación promedio</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-image">
+                            <i class="bi bi-brush-fill"></i>
+                            <p>Peluquería profesional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-5 align-items-center">
+                    <div class="col-md-6 order-md-2">
+                        <h3>Veterinaria</h3>
+                        <p>Atención veterinaria de calidad con equipo especializado. Consultas, vacunación, desparasitación y emergencias.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h4>10+</h4>
+                                <p>Años de experiencia</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>24/7</h4>
+                                <p>Emergencias</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <div class="service-image">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                            <p>Atención veterinaria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>Información de contacto.</p>
+        <!-- Nosotros Section -->
+        <section id="nosotros" class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="about-image">
+                            <i class="bi bi-building"></i>
+                            <p>Nuestra tienda</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h2>Sobre Nosotros</h2>
+                        <p class="lead">Más de 15 años cuidando de tus mascotas</p>
+                        <p>Somos una empresa familiar dedicada al bienestar de las mascotas. Nos apasiona lo que hacemos y trabajamos cada día para ofrecer los mejores productos y servicios.</p>
+                        <p>Nuestro equipo está formado por profesionales certificados que aman a los animales tanto como tú.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto Section -->
+        <section id="contacto" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">Contáctanos</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h3>Información de Contacto</h3>
+                        <div class="contact-info">
+                            <p><i class="bi bi-geo-alt-fill"></i> Calle Principal #123, Ciudad</p>
+                            <p><i class="bi bi-telephone-fill"></i> +34 123 456 789</p>
+                            <p><i class="bi bi-envelope-fill"></i> info@petshop.com</p>
+                            <p><i class="bi bi-clock-fill"></i> Lun - Sáb: 9:00 - 20:00</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Tu nombre">
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="Tu email">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Tu mensaje"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2025 Mi Proyecto Web. Todos los derechos reservados.</p>
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>PetShop</h5>
+                    <p>Tu tienda de confianza para mascotas</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Síguenos</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 PetShop. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
